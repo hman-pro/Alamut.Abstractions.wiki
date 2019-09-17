@@ -11,8 +11,8 @@ private Result<Foo> ExternalService()
      var value = new Foo("bar");
 
      return Result<Foo>.Okay(value);
-     return Result<Foo>.Exception(new TimeoutException());
-     return Result<Foo>.Error("something bad happend");
+     // return Result<Foo>.Exception(new TimeoutException());
+     // return Result<Foo>.Error("something bad happend");
 }
 
 public Foo Demo1()
@@ -28,3 +28,5 @@ public Foo Demo1()
     }
 }
 ```
+
+more samples for [Result[T]](https://github.com/SorenZ/Alamut.Abstractions/blob/master/test/Alamut.Abstractions.Test/Structure/ResultGenericTest.cs) and [Result](https://github.com/SorenZ/Alamut.Abstractions/blob/master/test/Alamut.Abstractions.Test/Structure/ResultTest.cs)
